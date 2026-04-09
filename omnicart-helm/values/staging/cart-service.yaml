@@ -1,0 +1,7 @@
+replicaCount: 2
+image:
+  tag: "latest"
+autoscaling:
+  enabled: false
+env:
+  ENV: staging

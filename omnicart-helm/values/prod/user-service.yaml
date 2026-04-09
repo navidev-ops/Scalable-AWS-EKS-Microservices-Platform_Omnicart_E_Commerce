@@ -1,0 +1,7 @@
+replicaCount: 4
+image:
+  tag: "latest"
+autoscaling:
+  enabled: true
+env:
+  ENV: prod
